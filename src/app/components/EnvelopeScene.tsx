@@ -33,7 +33,7 @@ export const EnvelopeScene = ({ onContinue }: EnvelopeSceneProps) => {
 
             <div className="text-center z-10">
               <span className="font-[Dancing_Script] text-4xl text-amber-100 tracking-widest drop-shadow-lg">
-                Mbali
+                
               </span>
               <div className="mt-2 text-amber-300/60 text-sm font-serif tracking-[0.3em]">
                 WITH LOVE

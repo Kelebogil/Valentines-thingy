@@ -213,7 +213,7 @@ export const ValentineQuestion = ({ onYes }: ValentineQuestionProps) => {
             ease: "easeInOut"
           }}
         >
-          Mbali 💕
+           Mine💕
         </motion.h1>
         
         <p className="font-[Lato] text-xl md:text-3xl text-stone-200 font-light tracking-wide leading-relaxed max-w-2xl mx-auto">

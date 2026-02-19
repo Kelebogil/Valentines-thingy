@@ -123,7 +123,7 @@ export const FinalConfirmation = () => {
           <p className="text-xl sm:text-3xl text-center text-amber-50 leading-relaxed">
             I choose you,{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-300 via-pink-300 to-amber-200">
-              Mbali AKA Shaka
+               Mine
             </span>
           </p>
 

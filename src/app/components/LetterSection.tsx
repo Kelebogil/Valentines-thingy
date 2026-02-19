@@ -20,7 +20,7 @@ export const LetterSection = ({ onContinue }: LetterSectionProps) => {
          transition={{ duration: 1.5 }}
        >
          <h2 className="font-[Dancing_Script] text-3xl md:text-4xl text-amber-100/90 mb-8 border-b border-white/10 pb-4">
-           Mbali💕🌙
+          Mine 💕🌙
          </h2>
 
          <div className="font-[Lato] text-stone-300 space-y-6 text-lg font-light leading-relaxed">

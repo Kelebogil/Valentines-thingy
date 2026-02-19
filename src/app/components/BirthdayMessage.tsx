@@ -23,7 +23,7 @@ export const BirthdayMessage = ({ onContinue }: BirthdayMessageProps) => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1 }}
       >
-        <h2 className="font-[Dancing_Script] text-4xl text-amber-100">Mbali 🌙</h2>
+        <h2 className="font-[Dancing_Script] text-4xl text-amber-100"> 🌙</h2>
         
         <div className="font-[Lato] text-lg md:text-xl text-stone-200 space-y-6 font-light leading-relaxed">
             <p>On this day, the world got brighter.</p>

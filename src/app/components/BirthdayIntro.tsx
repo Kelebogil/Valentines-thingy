@@ -42,7 +42,7 @@ export const BirthdayIntro = ({ onContinue }: BirthdayIntroProps) => {
               ease: "easeInOut"
             }}
           >
-            Happy Valentines Day bubu, <br /> Mbali Tindleni <span className="text-4xl">✨</span>
+            Happy Valentines Day bubu, <br />  Mee<span className="text-4xl">✨</span>
           </motion.h1>
           <p className="font-[Lato] text-rose-300 text-xl tracking-[0.5em] uppercase drop-shadow-lg">
             14 February
