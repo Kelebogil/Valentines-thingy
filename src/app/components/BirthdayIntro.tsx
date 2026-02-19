@@ -10,7 +10,7 @@ export const BirthdayIntro = ({ onContinue }: BirthdayIntroProps) => {
       {/* Background Image with Better Transparency */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://share.icloud.com/photos/0d1iwXSTLvvIXGazOVoMDn-iw"
+          src=""
           alt="Birthday Memory"
           className="w-full h-full object-cover opacity-20 filter blur-md scale-110"
         />
